@@ -1,0 +1,2 @@
+edit ising.c
+

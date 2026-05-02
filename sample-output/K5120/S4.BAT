@@ -1,0 +1,7 @@
+
+go32 ising 5120 2.250 50 10 d42250.txt
+go32 ising 5120 2.268 50 10 d42268.txt
+go32 ising 5120 2.269 50 10 d42269.txt
+go32 ising 5120 2.270 50 10 d42270.txt
+go32 ising 5120 2.290 50 10 d42290.txt
+

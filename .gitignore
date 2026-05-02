@@ -1,0 +1,20 @@
+# CLion / IntelliJ local state
+.idea/
+*.iml
+
+# Local task notes
+DATA_Auftrag_*.md
+AUFARBEITUNG_LEGACY_PROJEKT_NOTIZ.md
+
+# Build/output folders for future modernized code
+/cmake-build-*/
+/build/
+/out/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary local files
+/TEMP/
+/runtime/

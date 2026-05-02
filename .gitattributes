@@ -1,0 +1,22 @@
+# Normalize new repository text files.
+* text=auto eol=lf
+
+# Preserve imported historical source and output files as-is.
+src/** -text
+sample-output/** -text
+legacy-build-artifacts/** binary
+original/** binary
+
+# New documentation remains normal text.
+README.md text eol=lf diff merge
+docs/** text eol=lf diff merge
+**/INFO.md text eol=lf diff merge
+
+# DOS/Windows scripts keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Archive and legacy binary/document formats.
+*.zip binary
+*.xls binary
+*.doc binary
